@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultimate Game Booster</string>
+    <string name="tagline">Maximum Gaming Performance. Minimum Background Distractions.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Boost</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="boost_now">BOOST NOW</string>
+    <string name="stop_boost">STOP BOOST</string>
+    <string name="boosting_active">GAMING MODE ACTIVE</string>
+    <string name="boosting_standby">STANDBY • READY</string>
+    <string name="vpn_status_connected">Local Firewall Active</string>
+    <string name="vpn_status_disconnected">Local Firewall Idle</string>
+    <string name="dnd_status_active">DND Enabled</string>
+    <string name="dnd_status_inactive">DND Off</string>
+    <string name="dnd_permission_needed">DND Access Required</string>
+
+    <!-- Foreground Service Notifications -->
+    <string name="vpn_channel_name">Local Gaming Firewall</string>
+    <string name="vpn_channel_desc">Persistent notification while local per-app VPN filtering is active</string>
+    <string name="monitor_channel_name">Game Session &amp; Auto-Detect</string>
+    <string name="monitor_channel_desc">Monitors active game session and restores settings automatically</string>
+    <string name="accessibility_service_description">Detects when a registered game opens in the foreground so Ultimate Game Booster can automatically activate your selected gaming profile and restore normal settings when you exit.</string>
+
+    <!-- Disclaimers & Transparency -->
+    <string name="vpn_disclaimer">Local VPN runs exclusively on this device without external servers. Android allows blocking selected user apps, while core OS and system-critical services remain unaffected.</string>
+    <string name="optimizer_disclaimer">Safe Background Optimizer uses standard Android APIs only. It never kills system processes or claims root-level force-stops.</string>
+    <string name="profile_disclaimer">Profiles configure network firewall rules, Do Not Disturb, and telemetry frequency. Standard Android apps cannot alter hardware CPU/GPU clock speeds.</string>
+</resources>

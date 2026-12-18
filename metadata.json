@@ -1,0 +1,6 @@
+{
+  "name": "Ultimate Game Booster",
+  "description": "Gaming optimization app with local per-app VPN internet blocker, Do Not Disturb automation, real-time performance monitor, and safe background optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
